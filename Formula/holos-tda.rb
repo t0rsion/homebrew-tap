@@ -1,25 +1,25 @@
 class HolosTda < Formula
   desc "Vietoris-Rips persistence and checked degree-Rips modules"
   homepage "https://github.com/t0rsion/holos"
-  version "0.9.0"
+  version "0.10.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/t0rsion/holos/releases/download/v0.9.0/holos-tda-aarch64-apple-darwin.tar.xz"
-      sha256 "fc42e5dfc505ad0dbb0afe08dff83da606f895db0eca884adae78af1adfa4076"
+      url "https://github.com/t0rsion/holos/releases/download/v0.10.0/holos-tda-aarch64-apple-darwin.tar.xz"
+      sha256 "56790d383b1d4579f8ad009f69df2c6bbd526a90bea6551c8d454a1eadd149ee"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/t0rsion/holos/releases/download/v0.9.0/holos-tda-x86_64-apple-darwin.tar.xz"
-      sha256 "3becb9c384a61e754a34761bd82842ab32c50eed741349f0021ff59cec8d9804"
+      url "https://github.com/t0rsion/holos/releases/download/v0.10.0/holos-tda-x86_64-apple-darwin.tar.xz"
+      sha256 "f417443535c83ff57fbf499a298b71d5c7d6cc8a197f692215311c6f3fc39071"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/t0rsion/holos/releases/download/v0.9.0/holos-tda-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e535f8dcccdc53668ad261ef0597d0d3703d2d84f9e8a66d7cff6d98e1a54415"
+      url "https://github.com/t0rsion/holos/releases/download/v0.10.0/holos-tda-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "309aad8817a06fc3e001cd1a2e9d08119a4d7260bae34d9b2bbe431cde641d01"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/t0rsion/holos/releases/download/v0.9.0/holos-tda-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "4dcc78cebe3449089639cefe6ea3b339526316cf27daf1ceefa60cae78991e1f"
+      url "https://github.com/t0rsion/holos/releases/download/v0.10.0/holos-tda-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "3e0d67872790d8ae5ff2789f82fb7b7c850215713657ece719dfe1300ecba7bc"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
