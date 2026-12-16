@@ -1,25 +1,25 @@
 class HolosTdaCheck < Formula
   desc "Independent checker for Holos proof and coordinate artifacts"
   homepage "https://github.com/t0rsion/holos"
-  version "0.9.0"
+  version "0.10.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/t0rsion/holos/releases/download/v0.9.0/holos-tda-check-aarch64-apple-darwin.tar.xz"
-      sha256 "3ae202d50a5a5eb24f01c2e8b93d89b6fe89c401323b9d5d113f31b62a6d0849"
+      url "https://github.com/t0rsion/holos/releases/download/v0.10.0/holos-tda-check-aarch64-apple-darwin.tar.xz"
+      sha256 "31ddeb1422441d39439babb2a46ac241f4e89e18507b8027b13ef1e584462e7b"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/t0rsion/holos/releases/download/v0.9.0/holos-tda-check-x86_64-apple-darwin.tar.xz"
-      sha256 "9beb658567de0c27ef5ebb543dd7e16584171bcc1d7b7ea1b81f9ed550490953"
+      url "https://github.com/t0rsion/holos/releases/download/v0.10.0/holos-tda-check-x86_64-apple-darwin.tar.xz"
+      sha256 "d7b5c2ac4f0debc5f3cb053e1758f9825c4d3dc4974f223ebf6642be5a1d1659"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/t0rsion/holos/releases/download/v0.9.0/holos-tda-check-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "e18598d47cedd1386822b0824a1f1dec282b15560e0a26ac56b754c00b43fe7d"
+      url "https://github.com/t0rsion/holos/releases/download/v0.10.0/holos-tda-check-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "e05f0d710a17fd5c87573cdbbe433590876eb9326617e80a3282c04189fd5374"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/t0rsion/holos/releases/download/v0.9.0/holos-tda-check-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "0f945eef88cc3a226068be8b98b60b0bc07208ebefc6cfc69fc23569569daf9b"
+      url "https://github.com/t0rsion/holos/releases/download/v0.10.0/holos-tda-check-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "8cbc1cd9d398e6e0be1a8a4dabfd2f7eda42a328c0876a0b44b0d851255d76b3"
     end
   end
   license any_of: ["MIT", "Apache-2.0"]
